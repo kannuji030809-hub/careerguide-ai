@@ -19,3 +19,12 @@ This is a prototype matching system, not a validated AI prediction or aptitude t
 
 ## Salary feature
 The questionnaire now asks for an expected annual salary band and lets the student view entry-level or mid-career estimates. Selected Indian tech/professional roles have broad estimate ranges in ₹ LPA. This is a starter, not a comprehensive verified database; see `SALARY_DATA_NOTES.md`. Salary preference has only a small 8% ranking influence and does not override career-interest fit.
+
+
+## Deploy to Streamlit Community Cloud (GitHub)
+1. Extract this ZIP on your computer.
+2. Upload **all extracted files and folders** to the GitHub repository root. In particular, make sure `app.py` and the full `data/onet/` folder are visible in GitHub (not just this ZIP file).
+3. In Streamlit Cloud, choose this repository, branch `main`, and main file path `app.py`.
+4. Deploy. The app reads O*NET CSVs from `data/onet/` relative to `app.py`.
+
+If you see a missing O*NET CSV error, check that the repository contains `data/onet/career_interest_types.csv` and the other CSVs, with the same folder names and spelling.
